@@ -18,8 +18,6 @@ Any tampering results in a changed hash value, immediately exposing the modifica
 
 ## Running the Program
 
-Clone the repository:
-
 ```bash
 git clone <repo-url>
 
