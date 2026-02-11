@@ -151,7 +151,7 @@ int main(){
 	
 	int ch=0;
 	
-	while (ch==0 || ch==1 || ch==2 || ch==3 || ch==4){
+	while (ch>=0 && ch<=4){
 		printf("\n1. Add new block\n");
 		printf("2. Display all blocks\n");
 		printf("3. Verify Chain Integrity\n");

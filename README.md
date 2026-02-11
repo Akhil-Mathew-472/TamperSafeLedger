@@ -20,7 +20,17 @@ Any tampering results in a changed hash value, immediately exposing the modifica
 
 ```bash
 git clone <repo-url>
+```
 
+##C Program:
+
+```bash
 gcc -o ledger tampersafe_ledger.c -lssl -lcrypto
 ./ledger
+```
+##Java Program:
+
+```bash
+javac TamperSafeLedger.java
+java TamperSafeLedger
 ```
